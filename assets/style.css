@@ -1,0 +1,21 @@
+/* Chat message styling */
+.stChatMessage {
+    padding: 12px;
+    border-radius: 15px;
+    margin-bottom: 8px;
+}
+
+/* User message */
+[data-testid="stChatMessage"] [data-testid="user"] {
+    background-color: #f0f2f6;
+}
+
+/* Bot message */
+[data-testid="stChatMessage"] [data-testid="assistant"] {
+    background-color: #e3f2fd;
+}
+
+/* Input box */
+.stTextInput > div > div > input {
+    border-radius: 20px !important;
+}
